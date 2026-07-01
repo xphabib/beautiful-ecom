@@ -1,0 +1,14 @@
+import type { SVGProps } from "react";
+type P=SVGProps<SVGSVGElement>&{weight?:string};
+const I=({children,...p}:P&{children:React.ReactNode})=><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" {...p}>{children}</svg>;
+export const ArrowRight=(p:P)=><I {...p}><path d="M5 12h14M14 7l5 5-5 5"/></I>;
+export const MagnifyingGlass=(p:P)=><I {...p}><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></I>;
+export const Heart=({weight,...p}:P)=><I {...p} fill={weight==="fill"?"currentColor":"none"}><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/></I>;
+export const ShoppingBag=(p:P)=><I {...p}><path d="M5 8h14l-1 13H6L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></I>;
+export const UserCircle=(p:P)=><I {...p}><circle cx="12" cy="12" r="9"/><circle cx="12" cy="9" r="3"/><path d="M6.5 19a6 6 0 0 1 11 0"/></I>;
+export const List=(p:P)=><I {...p}><path d="M4 7h16M4 12h16M4 17h16"/></I>;
+export const Star=({weight,...p}:P)=><I {...p} fill={weight==="fill"?"currentColor":"none"}><path d="m12 2 3 6 7 .9-5 4.8 1.3 6.8L12 17.3l-6.3 3.2L7 13.7 2 8.9 9 8l3-6Z"/></I>;
+export const Truck=(p:P)=><I {...p}><path d="M3 6h11v10H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></I>;
+export const ShieldCheck=(p:P)=><I {...p}><path d="M12 2 4 5v6c0 5 3.4 9 8 11 4.6-2 8-6 8-11V5l-8-3Z"/><path d="m8 12 2.5 2.5L16 9"/></I>;
+export const Wallet=(p:P)=><I {...p}><path d="M3 6h17v13H3zM3 8V5h14v3M15 13h5"/></I>;
+export const Headset=(p:P)=><I {...p}><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2ZM20 14h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Z"/></I>;

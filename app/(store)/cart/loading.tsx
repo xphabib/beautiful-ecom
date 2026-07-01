@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="loading-page"><div className="container"><div className="skeleton panel-title-skeleton"/><div className="loading-cart"><div>{[1,2,3].map(x=><div className="skeleton" key={x}/>)}</div><aside className="skeleton"/></div></div></main>}

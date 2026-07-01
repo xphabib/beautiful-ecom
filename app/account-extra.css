@@ -1,0 +1,1 @@
+.account-wishlist{grid-template-columns:repeat(3,1fr)}.account-wishlist .product-image{height:245px}@media(max-width:650px){.account-wishlist{grid-template-columns:1fr 1fr}.account-wishlist .product-image{height:210px}}

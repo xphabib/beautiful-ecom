@@ -1,0 +1,3 @@
+"use client";
+import Image from "next/image";import {useState} from "react";
+export default function ProductGallery({images,name}:{images:{id:string;url:string;alt:string|null}[];name:string}){const [selected,setSelected]=useState(0);return <div className="product-gallery"><div className="detail-image"><Image unoptimized src={images[selected].url} alt={images[selected].alt||name} fill priority sizes="55vw"/><span className="image-count">{selected+1} / {images.length}</span></div>{images.length>1&&<div className="gallery-thumbs">{images.map((x,i)=><button className={selected===i?"active":""} key={x.id} onClick={()=>setSelected(i)} aria-label={`View image ${i+1}`}><Image unoptimized src={x.url} alt={x.alt||name} fill sizes="100px"/></button>)}</div>}</div>}

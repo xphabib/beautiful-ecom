@@ -1,0 +1,1 @@
+import Link from "next/link";export default function Unauthorized(){return <main className="page-shell"><div className="container empty"><h1>Access denied</h1><p>Your account does not have permission to open this page.</p><Link href="/" className="btn primary">Return home</Link></div></main>}

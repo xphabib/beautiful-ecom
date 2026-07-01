@@ -1,0 +1,1 @@
+import Link from "next/link";export default function Failed(){return <main className="page-shell"><div className="container empty"><h1>Payment not completed</h1><p>No charge was recorded. Your reserved inventory has been released.</p><Link href="/shop" className="btn primary">Return to shop</Link></div></main>}

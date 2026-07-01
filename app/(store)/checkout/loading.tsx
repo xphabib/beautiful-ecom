@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="loading-page"><div className="container loading-checkout"><div><div className="skeleton panel-title-skeleton"/><div className="skeleton form-skeleton"/></div><aside className="skeleton"/></div></main>}
